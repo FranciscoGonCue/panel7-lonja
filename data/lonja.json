@@ -842,23 +842,8 @@
     "2026-11-03": 3
    }
   },
-  "actualizado": "2026-12-08T20:36:22+00:00",
-  "avisos": [
-   "cebada 2018-12-17: 264 €/t parece un salto raro; no se guarda (revisar https://www.agronewscastillayleon.com/asi-han-cotizado-los-cereales-ecologicos-esta-semana-en-la-lonja-del-ebro/)",
-   "trigo_pienso 2022-10-30: corregido 375 → 357",
-   "cebada 2022-10-30: corregido 341 → 345",
-   "maiz 2022-10-30: corregido 355 → 357",
-   "trigo_duro 2022-10-30: corregido 489 → 491",
-   "trigo_pienso 2022-12-08: 249 €/t parece un salto raro; no se guarda (revisar https://www.agronewscastillayleon.com/fuerte-bajada-del-girasol-en-la-lonja-del-ebro-perdiendo-14-euros-mientras-que-el-trigo-desciende-10/)",
-   "cebada 2023-01-09: 336 €/t parece un salto raro; no se guarda (revisar https://www.agronewscastillayleon.com/ascenso-de-2-y-3-euros-para-la-cebada-y-el-trigo-en-la-lonja-del-ebro-donde-bajan-el-pollo-la/)",
-   "trigo_duro 2023-01-09: 301 €/t parece un salto raro; no se guarda (revisar https://www.agronewscastillayleon.com/ascenso-de-2-y-3-euros-para-la-cebada-y-el-trigo-en-la-lonja-del-ebro-donde-bajan-el-pollo-la/)",
-   "cebada 2023-02-06: 284 €/t parece un salto raro; no se guarda (revisar https://www.agronewscastillayleon.com/bajada-de-ocho-euros-del-girasol-en-la-lonja-del-ebro-donde-descienden-los-cereales-y-repuntan-los/)",
-   "cebada 2023-02-13: 221 €/t parece un salto raro; no se guarda (revisar https://www.agronewscastillayleon.com/nueva-caida-de-cinco-euros-del-girasol-en-la-lonja-del-ebro-donde-trigo-y-cebada-suben/)",
-   "maiz 2023-11-14: 238 €/t parece un salto raro; no se guarda (revisar https://www.agronewscastillayleon.com/lonja-ebro-pollo-sube/)",
-   "cebada 2024-07-24: 312 €/t parece un salto raro; no se guarda (revisar https://www.agronewscastillayleon.com/la-bajada-lechones-ebro/)",
-   "cebada 2025-01-20: 247 €/t parece un salto raro; no se guarda (revisar https://www.agronewscastillayleon.com/lonja-del-ebro-trigo-cebada/)",
-   "colza 2025-01-20: 530 €/t parece un salto raro; no se guarda (revisar https://www.agronewscastillayleon.com/lonja-del-ebro-trigo-cebada/)"
-  ]
+  "actualizado": "2026-12-08T20:41:55+00:00",
+  "avisos": []
  },
  "source": "Lonja del Ebro vía AgroNews (agronewscastillayleon.com)"
 }
