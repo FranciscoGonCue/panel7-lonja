@@ -316,6 +316,19 @@ def main(argv: list[str] | None = None) -> int:
     if a.dry_run:
         log(f"simulación: {cambios} cambios, {leidos} artículos con precios")
         return 0
+    # no reescribir (ni hacer commit) si solo cambiaría la hora de actualización
+    try:
+        with open(ruta, encoding="utf-8") as f:
+            antes = json.load(f)
+    except (OSError, ValueError):
+        antes = None
+    def sin_hora(x):
+        x = json.loads(json.dumps(x))
+        x.get("_meta", {}).pop("actualizado", None)
+        return x
+    if antes is not None and sin_hora(antes) == sin_hora(d):
+        log("sin sesiones nuevas: el archivo no cambia")
+        return 0
     escribir(ruta, d)
     log(f"guardado {ruta}: {cambios} cambios de {leidos} artículos con precios")
     return 0
