@@ -1,0 +1,49 @@
+name: Actualizar lonja
+
+on:
+  schedule:
+    - cron: "17 18 * * *"      # todos los días a las 18:17 UTC (la noticia de la sesión sale con días de retraso)
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: "Páginas de búsqueda extra para reconstruir histórico (0 = normal)"
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lonja
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Pruebas del lector
+        run: python -m pytest -q tests
+
+      - name: Leer las sesiones nuevas
+        run: python -m scraper.run --backfill "${{ github.event.inputs.backfill || 0 }}"
+
+      - name: Guardar si ha cambiado
+        run: |
+          if git diff --quiet -- data/lonja.json; then
+            echo "Sin cambios"
+          else
+            git config user.name  "lonja-bot"
+            git config user.email "lonja-bot@users.noreply.github.com"
+            git add data/lonja.json
+            git commit -m "Lonja: datos actualizados $(date -u +%F)"
+            git push
+          fi
